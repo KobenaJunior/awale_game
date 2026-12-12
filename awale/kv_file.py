@@ -85,6 +85,18 @@ ScreenManager:
         text_color:1,1,1,1
         on_press:root.start()
 
+
+    MDFlatButton:
+        id:button_model
+        text:'DQN'
+        pos_hint:{'center_x':.93,'center_y':.96}
+        md_bg_color:1,1,1,1
+        theme_text_color:'Custom'
+        text_color:0,0,1,1
+        bold:True
+        on_press:root.choice_model()
+
+
     MDBoxLayout:
         orientation:'vertical'
         halign:'center'

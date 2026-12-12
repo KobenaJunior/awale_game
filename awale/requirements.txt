@@ -1,2 +1,4 @@
 kivymd
 kivy
+torch
+numpy

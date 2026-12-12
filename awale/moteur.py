@@ -1,6 +1,5 @@
 class MoteurAwale():
 	# MOTEUR DE JEU Version 2
-	
 	def jeu(self,plateau,tour,pointA,pointB,idx):
 		# global tour
 		self.plateau=plateau
@@ -19,7 +18,7 @@ class MoteurAwale():
 		if(is_joueur_A):
 			self.pointA+=point_gagne
 			print(f"reflexion: pour le coup:{idx} on obtiens {self.pointA}, ")
-			print(f"plateau:{self.plateau}\n")
+			# print(f"plateau:{self.plateau}\n")
 		else:
 			self.pointB+=point_gagne
 		return self.plateau,self.pointA,self.pointB,lst_indx
@@ -31,6 +30,7 @@ class MoteurAwale():
 			table=range(0,index+1)
 		elif(index in range(6,12)):
 			table=range(6,index+1)
+		# print(f"On capture de {table}")
 		for i in table[::-1]:
 			if(self.plateau[i] in range(2,4)):
 				# print(f"capture de {self.plateau[i]} pions pour{self.tour}\n")
@@ -64,7 +64,7 @@ class MoteurAwale():
 				p=self.capture(last_index)
 			else:
 				self.distribution(last_index,intervalle)
-		# print(f"plateau: {self.plateau}, pions restant {sum(self.plateau)},point A: {self.pointA} point B {self.pointB}\n")
+		print(f"plateau: {self.plateau}, pions restant {sum(self.plateau)},point A: {self.pointA} point B {self.pointB}\n")
 		# print(f"plateau: {self.plateau}")
 		l=last_index
 		self.last_index.append(l)
